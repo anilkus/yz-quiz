@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz | Bilgisayar Programcılığı</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust">
+    <div class="ust-ic">
+      <span class="kurum">Yozgat Bozok Üniversitesi · Boğazlıyan MYO</span>
+      <h1 id="baslik">Quiz</h1>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Öğretim türü -->
+    <section id="adim-tur" class="kart">
+      <h2>Öğretim türünü seç</h2>
+      <p class="soluk">20 soru, her biri 5 puan. Sınava yalnızca bir kez girebilirsin.</p>
+      <div class="tur-secim">
+        <button class="tur" data-grup="orgun">Normal Öğretim</button>
+        <button class="tur" data-grup="uzaktan">Uzaktan Öğretim</button>
+      </div>
+    </section>
+
+    <!-- 2. Öğrenci seçimi -->
+    <section id="adim-ogrenci" class="kart" hidden>
+      <button class="geri" id="geri">← Öğretim türü</button>
+      <h2 id="grup-baslik">Adını seç</h2>
+      <label for="ogrenci">Ad Soyad</label>
+      <select id="ogrenci"><option value="">Yükleniyor...</option></select>
+      <div id="no-alan" hidden>
+        <label for="no">Öğrenci Numarası</label>
+        <input id="no" inputmode="numeric" autocomplete="off" placeholder="Doğrulama için">
+      </div>
+      <p class="uyari">Başkasının adıyla giriş yapmak disiplin suçudur. Gönderdiğin an puanın kaydedilir ve tekrar giriş yapılamaz.</p>
+      <button id="basla" class="ana-btn" disabled>Sınava Başla</button>
+      <p id="hata1" class="hata" hidden></p>
+    </section>
+
+    <!-- 3. Sorular -->
+    <section id="adim-sinav" hidden>
+      <div class="sinav-ust">
+        <span id="kim"></span>
+        <span id="ilerleme">0 / 20</span>
+      </div>
+      <form id="sinav-form"></form>
+      <div class="kart gonder-kart">
+        <p id="bos-uyari" class="soluk"></p>
+        <button id="gonder" class="ana-btn">Sınavı Bitir ve Gönder</button>
+        <div id="onay" hidden>
+          <p><strong>Emin misin?</strong> Gönderdikten sonra cevapları değiştiremezsin.</p>
+          <button id="onay-evet" class="ana-btn">Evet, gönder</button>
+          <button id="onay-hayir" class="ikinci-btn">Vazgeç</button>
+        </div>
+        <p id="hata2" class="hata" hidden></p>
+      </div>
+    </section>
+
+    <!-- 4. Sonuç -->
+    <section id="adim-sonuc" class="kart sonuc" hidden>
+      <h2>Sınavın kaydedildi</h2>
+      <div class="puan" id="puan">0</div>
+      <p id="sonuc-detay" class="soluk"></p>
+      <p class="soluk">Bu sayfayı kapatabilirsin.</p>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
