@@ -16,7 +16,7 @@ var AYAR = {
   SORU_PUANI: 5,          // 20 soru x 5 = 100
   PUAN_SUTUNU: "S2",      // puanın yazılacağı sütun başlığı
   GIRMEDI_DEGERI: "-1",   // menüden girmeyenlere yazılan değer
-  SINAV_ADI: "Quiz"
+  SINAV_ADI: "Yapay Zekâya Giriş Quiz"
 };
 
 var GRUPLAR = {
